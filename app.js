@@ -107,6 +107,21 @@
   addEventListener('resize', navState);
   navState();
 
+  /* ---------------- phone menu ---------------- */
+  const burger = $('#burger'), menu = $('#menu');
+  const setMenu = open => {
+    menu.hidden = false;
+    menu.classList.toggle('on', open);
+    nav.classList.toggle('open', open);
+    document.body.classList.toggle('menu-open', open);
+    burger.setAttribute('aria-expanded', open);
+    burger.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  };
+  burger.addEventListener('click', () => setMenu(!menu.classList.contains('on')));
+  menu.addEventListener('click', e => { if (e.target.closest('a')) setMenu(false); });
+  addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
+  addEventListener('resize', () => { if (innerWidth > 700) setMenu(false); });
+
   /* ---------------- process media swap ---------------- */
   const imgs = $$('#pcMedia img');
   const io = new IntersectionObserver(es => es.forEach(en => {

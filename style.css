@@ -203,8 +203,9 @@ body.lock{overflow:hidden}
   .lede{font-size:15.5px;margin-bottom:20px}
   .cta{gap:22px}
   .win{left:0;right:0;bottom:0;top:var(--wt,55%)}
-  .st-big{font-size:46px}
-  .st-small{font-size:16px}
+  .statement{bottom:8vh}
+  .st-big{font-size:clamp(32px,10.6vw,46px);margin-bottom:16px}
+  .st-small{font-size:15px}
   .fin-head{padding:2.5vh var(--gut) 2vh}
   .fin-head h2{font-size:40px}
   .fin-head p{display:none}
@@ -246,6 +247,8 @@ body.lock{overflow:hidden}
 }
 @media(max-width:700px) and (max-height:720px){
   .big{font-size:19vw}
+  .st-big{font-size:clamp(30px,9vw,36px)}
+  .st-small{font-size:13.5px}
   .lede{font-size:14px;margin-bottom:14px}
   .fin h3{font-size:30px}
   .fin p{display:none}
@@ -263,3 +266,26 @@ body.lock{overflow:hidden}
 .prices{position:relative;overflow:hidden}
 .prices::before{content:"GT";position:absolute;right:-2vw;top:50%;transform:translateY(-50%);font:italic 400 min(62vw,900px)/.8 var(--serif);letter-spacing:-.06em;color:var(--porc);opacity:.045;pointer-events:none;user-select:none;white-space:nowrap}
 .prices>*{position:relative}
+
+/* phone menu: logo + hamburger only; links and the request button live in the overlay */
+.burger,.menu-overlay{display:none}
+@media(max-width:700px){
+  .navbtn{display:none}
+  .burger{display:block;position:relative;margin-left:auto;width:44px;height:44px;border:0;background:none;color:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
+  .burger span{position:absolute;left:10px;right:10px;height:1.5px;background:currentColor;transition:transform .45s cubic-bezier(.7,0,.2,1),top .45s cubic-bezier(.7,0,.2,1)}
+  .burger span:first-child{top:18px}.burger span:last-child{top:26px}
+  .nav.open{background:transparent;border-bottom-color:transparent;color:var(--porc)}
+  .nav.open .burger span:first-child{top:22px;transform:rotate(45deg)}
+  .nav.open .burger span:last-child{top:22px;transform:rotate(-45deg)}
+  .menu-overlay{display:flex;flex-direction:column;justify-content:center;position:fixed;inset:0;z-index:39;background:var(--ox2);color:var(--porc);padding:var(--navh) var(--gut) 40px;clip-path:inset(0 0 100% 0);visibility:hidden;transition:clip-path .7s cubic-bezier(.7,0,.2,1),visibility 0s .7s}
+  .menu-overlay[hidden]{display:flex}
+  .menu-overlay.on{clip-path:inset(0 0 0 0);visibility:visible;transition:clip-path .7s cubic-bezier(.7,0,.2,1)}
+  .menu-overlay nav{display:flex;flex-direction:column;align-items:flex-start;gap:6px}
+  .menu-overlay nav a{font:italic 400 clamp(44px,13vw,60px)/1.12 var(--serif);letter-spacing:-.02em;opacity:0;transform:translateY(24px);transition:opacity .6s,transform .6s}
+  .menu-overlay.on nav a{opacity:1;transform:none}
+  .menu-overlay.on nav a:nth-child(1){transition-delay:.25s}.menu-overlay.on nav a:nth-child(2){transition-delay:.31s}.menu-overlay.on nav a:nth-child(3){transition-delay:.37s}.menu-overlay.on nav a:nth-child(4){transition-delay:.43s}.menu-overlay.on nav a:nth-child(5){transition-delay:.52s}
+  .menu-overlay nav a.mo-cta{font:600 16px/1 var(--sans);letter-spacing:0;background:var(--porc);color:var(--ink);padding:17px 26px;margin-top:30px}
+  .mo-foot{position:absolute;left:var(--gut);bottom:34px;margin:0;font-size:13px;opacity:.55}
+  body.menu-open{overflow:hidden}
+}
+@media(prefers-reduced-motion:reduce){.menu-overlay,.menu-overlay nav a,.burger span{transition:none!important}}
