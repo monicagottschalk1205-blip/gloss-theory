@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gloss Theory | Nail studio in Tulsa</title>
+<meta name="description" content="Gloss Theory is a private, one-chair nail studio off Cherry Street in Tulsa. Gel-X, sculpted acrylic, chrome and hand-painted sets by Remi Vance. Concept site.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="images/favicon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..600;1,6..96,400..600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=11">
+</head>
+<body>
+
+<!-- OPENER -->
+<div class="opener" id="opener" aria-hidden="true">
+  <p class="op-logo" id="opLogo">Gloss Theory</p>
+</div>
+
+<!-- NAV -->
+<header class="nav" id="nav">
+  <a href="#top" class="logo" aria-label="Gloss Theory, home">Gloss Theory</a>
+  <nav class="links" aria-label="Main">
+    <a href="#finishes">Finishes</a><a href="#prices">Prices</a><a href="#work">Work</a><a href="#faq">Policies</a>
+  </nav>
+  <a href="#book" class="navbtn">Request a set</a>
+</header>
+
+<main id="top">
+
+<!-- HERO + GROW -->
+<div class="hero-wrap" id="heroWrap">
+<section class="hero" id="hero">
+  <div class="hero-in">
+    <h1 class="big" aria-label="Gloss Theory">
+      <span class="line l1"><span>Gloss</span></span>
+      <span class="line l2"><span>Theory</span></span>
+    </h1>
+    <p class="lede">A private, one-chair nail studio off Cherry Street in Tulsa. Gel-X, sculpted acrylic, chrome and hand-painted sets, built slowly by Remi. Now booking January.</p>
+    <div class="cta"><a href="#book" class="btn dark">Request a set</a><a href="#prices" class="textlink">See prices</a></div>
+  </div>
+  <div class="win" id="win"><img src="images/hero.jpg" alt="Glossy oxblood gel nails, close up"></div>
+  <div class="statement" id="statement">
+    <p class="st-big">Every set starts as a theory.</p>
+    <p class="st-small">Shape, shade, finish, length. You bring the inspo, we work it out together, then Remi builds it by hand, one nail at a time.</p>
+  </div>
+</section>
+</div>
+
+<!-- FINISHES (horizontal) -->
+<section class="finishes" id="finishes">
+  <div class="fin-head">
+    <h2>The finishes</h2>
+    <p>Five house finishes Remi is known for. Every one can be worn short or long, on Gel-X or acrylic.</p>
+  </div>
+  <div class="fin-track" id="finTrack"></div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <figure class="ab-img"><img src="images/about.jpg" alt="Remi smiling, in a grey tank and open black shirt" loading="lazy"></figure>
+  <div class="ab-text">
+    <h2>Meet Remi</h2>
+    <p class="ab-lead">Seven years in, still obsessed with the moment a top coat catches the light.</p>
+    <p>Remi Vance trained in Dallas, came home to Tulsa in 2023 and opened a one-chair suite off Cherry Street, so every appointment is just the two of you. No rush, no back-to-back chairs, no guessing what you meant by “nude.”</p>
+    <p>She is a licensed nail technician who specializes in structured Gel-X, sculpted acrylic and fine hand-painted detail. Sets are booked in long blocks so there is time to get the shape exactly right.</p>
+  </div>
+</section>
+
+<!-- PRICES -->
+<section class="prices" id="prices">
+  <div class="pr-head">
+    <h2>Prices</h2>
+    <p>Base prices for a full set. Your exact price comes back with your quote, before you book.</p>
+  </div>
+  <div class="pr-grid" id="prGrid"></div>
+  <p class="pr-note">Fills are $15 off the acrylic base price, within three weeks. A $25 deposit holds your time and goes toward your set.</p>
+</section>
+
+<!-- WORK WALL -->
+<section class="work" id="work">
+  <div class="wk-head">
+    <h2>Recent work</h2>
+    <p>Straight from the chair, no filters beyond good light.</p>
+  </div>
+  <div class="wall" id="wall"></div>
+</section>
+
+<!-- PROCESS -->
+<section class="process" id="process">
+  <div class="pc-media" id="pcMedia"></div>
+  <div class="pc-steps" id="pcSteps">
+    <h2>How an appointment goes</h2>
+  </div>
+</section>
+
+<!-- BOOK -->
+<section class="book" id="book">
+  <figure class="bk-img"><img src="images/v-booking.jpg" alt="Pearl-white almond nails and chunky gold and silver rings against a cream blazer" loading="lazy"></figure>
+  <div class="bk-text">
+    <h2>Request a set</h2>
+    <p>Tell Remi what you are thinking. You will get a quote and two or three times within a day, then a $25 deposit locks it in.</p>
+    <form class="bk-form" id="bkForm" novalidate>
+      <div class="row2">
+        <label class="fld"><span>Name</span><input id="fName" name="name" autocomplete="name" required></label>
+        <label class="fld"><span>Phone or Instagram</span><input id="fContact" name="contact" required></label>
+      </div>
+      <label class="fld"><span>Best days</span>
+        <select id="fDay" name="day"><option>Any weekday</option><option>Tuesday or Wednesday</option><option>Thursday or Friday</option><option>Saturday</option></select>
+      </label>
+      <label class="fld"><span>What are you thinking?</span><textarea id="fNotes" name="notes" rows="3" placeholder="Shape, color, length, inspo links"></textarea></label>
+      <button class="btn dark wide" type="submit">Send my request</button>
+      <p class="bk-done" id="bkDone" role="status" hidden></p>
+    </form>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq" id="faq">
+  <h2>Policies</h2>
+  <div class="qa" id="qa"></div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <p class="foot-word">Gloss Theory</p>
+  <div class="foot-cols">
+    <div><h3>Studio</h3><p>Cherry Street District, Tulsa, OK<br>Exact suite sent with your confirmation</p></div>
+    <div><h3>Hours</h3><p>Tuesday to Friday, 10 to 7<br>Saturday, 9 to 4</p></div>
+    <div><h3>Contact</h3><p>(918) 555-0143<br>@glosstheory.studio</p></div>
+  </div>
+  <p class="foot-small">Concept site designed by GottsDesigns. Gloss Theory and Remi Vance are fictional; photos are for presentation only.</p>
+</footer>
+
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="app.js?v=5"></script>
+</body>
+</html>
